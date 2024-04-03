@@ -5,6 +5,11 @@ The project aims to create a wirelessly operated door unlocker in case someone f
 inside but have their smartphone on them.
 
 While not a commercial product, the system must provide some amount of security.
+A Root certificate will be used to sign both server (RPI3) and client(Phone).
+The server will check the certificate chain to ensure that the device is who they claim to be, and that
+they are authorized to access the door.
+
+
 The lock is a Cisa (TM) rim lock. To unlock, it needs 12VAC, which is provided by the power supply.
 The power supply is not too intricate, basically a transformer connected to mains, with a flywheel diode on
 the secondary side.
@@ -23,6 +28,7 @@ The code will run on my own Raspberry Pi 3.
 
 # Open Source Projects Used
 So far I don't know what I will be using but the Qt framework.
+OpenSSL will be used to generate the certificates/keys, and is a dependency of Qt networking framework.
 
 # Previously Discussed Content
 Currently, I do not intend to use previously discussed content.
