@@ -54,4 +54,4 @@ IdrisCodes: One man team.
 
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Schedule page](https://github.com/users/IdrisCodes/projects/1)
