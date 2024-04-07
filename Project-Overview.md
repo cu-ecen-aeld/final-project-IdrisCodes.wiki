@@ -21,7 +21,7 @@ The relay controls the transformer connection to mains.
 
 
 # Target Build System
-Verdict is still out but I'm leaning more towards buildroot.
+Yocto
 
 # Hardware Platform
 The code will run on my own Raspberry Pi 3.
