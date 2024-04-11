@@ -27,8 +27,9 @@ Yocto
 The code will run on my own Raspberry Pi 3.
 
 # Open Source Projects Used
-So far I don't know what I will be using but the Qt framework.
+I will be using Qt framework.
 OpenSSL will be used to generate the certificates/keys, and is a dependency of Qt networking framework.
+I also rely on libgpiod to control GPIO output from userspace.
 
 # Previously Discussed Content
 Currently, I do not intend to use previously discussed content.
