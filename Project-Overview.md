@@ -47,8 +47,9 @@ Then there is mobile app development. Since I am familiar with C++ and Qt, I cho
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
 
 # Source Code Organization
+Secure server application (DoorUnlocker) code [here](https://github.com/cu-ecen-aeld/final-project-IdrisCodes)
 Mobile app code will be hosted [here](https://github.com/IdrisCodes/aeld-final-project-mobile-app)
-TODO: Add buildroot or yocto repo link.
+Yocto project for the image [here](https://github.com/IdrisCodes/aeld-final-project-yocto)
 
 ## Team project members:
 IdrisCodes: One man team.
