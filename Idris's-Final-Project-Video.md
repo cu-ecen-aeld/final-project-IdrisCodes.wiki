@@ -3,7 +3,7 @@
 This page provides an overview of Idris's contribution to the AESD Final Project RaspberryPi Door Unlocker
 
 # Video Outline
-See <TODO: insert link to video>
+See [Youtube video](https://youtu.be/UC6rttG2oL0)
 
 The video demonstrates:
 - The code for the server application
