@@ -1,5 +1,3 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
-
 # Overview
 The project aims to create a wirelessly operated door unlocker in case someone forgets their keys
 inside but have their smartphone on them.
@@ -35,16 +33,14 @@ I also rely on libgpiod to control GPIO output from userspace.
 Currently, I do not intend to use previously discussed content.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
-
 The project will rely on encryption to provide security, as discussed in the last course's videos. The application will use TLS enabled sockets. Both device and server will have certificates signed by a certificate authority (me) and will verify each others certificate chains, in order for them to trust the other party.
 
-I will also need to set up Qt 6 cross-compilation for the Raspberry Pi. [As discussed here](https://wiki.qt.io/Cross-Compile_Qt_6_for_Raspberry_Pi)
+I will also need to set up Qt 6 cross-compilation for the Raspberry Pi. [As discussed here](https://wiki.qt.io/Cross-Compile_Qt_6_for_Raspberry_Pi) This is needed for the app development, since I want to be able to develop and debug from my PC, the application running on target. The RPI will be running Raspberry Pi OS at this point, not a custom image.
 
 Then there is mobile app development. Since I am familiar with C++ and Qt, I chose to develop my simple application in Qt, for my Android device. The app should be easily ported to iOS without a change, thanks to Qt being cross-platform.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+I did not rely on material from the course because I wanted to experience running the steps of the build mannually.
 
 # Source Code Organization
 * Secure server application (DoorUnlocker) code [here](https://github.com/cu-ecen-aeld/final-project-IdrisCodes)
